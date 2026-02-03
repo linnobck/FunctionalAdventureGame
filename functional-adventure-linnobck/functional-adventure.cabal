@@ -13,7 +13,11 @@ extra-source-files:
 
 library
   exposed-modules:
+      Direction
+      Example
       Item
+      Player
+      Room
   other-modules:
       Paths_functional_adventure
   hs-source-dirs:
@@ -25,6 +29,7 @@ library
   build-depends:
       base >=4.7 && <5
     , containers
+    , random
   default-language: GHC2021
 
 executable functional-adventure-exe
@@ -41,6 +46,7 @@ executable functional-adventure-exe
       base >=4.7 && <5
     , containers
     , functional-adventure
+    , random
   default-language: GHC2021
 
 test-suite functional-adventure-test
@@ -61,4 +67,5 @@ test-suite functional-adventure-test
     , functional-adventure
     , hspec
     , hspec-discover
+    , random
   default-language: GHC2021

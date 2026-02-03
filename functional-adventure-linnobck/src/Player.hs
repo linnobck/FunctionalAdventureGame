@@ -25,3 +25,11 @@ newLocation roomName player = player { location = roomName }
 
 isCarryingAnything :: Player -> Bool
 isCarryingAnything (Player inventory _ _) = not (null inventory)
+
+
+you :: Player
+you = Player
+  { inventory = []
+  , maxWeight = 100
+  , location = "kitchen"
+  }
